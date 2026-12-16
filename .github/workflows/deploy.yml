@@ -314,6 +314,16 @@ jobs:
             --rule-strong: rgb(220 240 255 / 0.24);
             --on-ink: #081426;
           }
+
+          /* Keep the format labels clear by disabling the moving pour effects. */
+          .pour-stream {
+            animation: none !important;
+            stroke-dasharray: none !important;
+          }
+
+          .vessel-fill[data-pouring="true"] {
+            animation: none !important;
+          }
           """
 
           css.write_text(s)
