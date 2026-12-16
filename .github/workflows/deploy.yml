@@ -211,7 +211,7 @@ jobs:
           edit(
               "src/app/Intro.tsx",
               '<div className="mt-[clamp(2rem,6vh,3.5rem)] grid gap-x-8',
-              '<p className="mb-7 text-center text-sm font-semibold tracking-wide text-ink-2 sm:text-base">'
+              '<p className="mt-8 mb-7 text-center text-sm font-semibold tracking-wide text-ink-2 sm:text-base">'
               'Free Online PDF Converter'
               '</p>\n'
               '<div className="mt-[clamp(2rem,6vh,3.5rem)] grid gap-x-8'
